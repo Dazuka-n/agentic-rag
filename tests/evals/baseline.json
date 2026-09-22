@@ -1,0 +1,10 @@
+{
+  "faithfulness": 0.87,
+  "context_precision": 0.83,
+  "context_recall": 0.80,
+  "citation_accuracy": 0.91,
+  "answer_relevancy": 0.88,
+  "p95_latency_ms": 2300,
+  "git_sha": "placeholder",
+  "n_questions": 90
+}
