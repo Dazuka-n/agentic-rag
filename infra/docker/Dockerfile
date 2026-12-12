@@ -2,7 +2,7 @@
 # One image for API and worker. Default CMD runs the API; compose/ECS override it for the worker.
 
 # ---------- builder ----------
-FROM python:3.12-slim AS builder
+FROM python:3.13-slim AS builder
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 
 ENV UV_COMPILE_BYTECODE=1 \
@@ -22,7 +22,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --frozen --no-dev
 
 # ---------- runtime ----------
-FROM python:3.12-slim AS runtime
+FROM python:3.13-slim AS runtime
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends curl \
