@@ -44,7 +44,7 @@ jobs:
       ENV: test
       UV_FROZEN: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - uses: astral-sh/setup-uv@v5
